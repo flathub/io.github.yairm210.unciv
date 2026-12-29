@@ -55,9 +55,13 @@
   </content_rating>
 
   <releases>
+    <release version="5.0.11" date="2026-12-28">
+      <url type="details">https://github.com/yairm210/Unciv/releases/tag/5.0.11</url>
+      <description></description>
+    </release>
     <release version="5.0.10-patch1" date="2026-12-27">
       <url type="details">https://github.com/yairm210/Unciv/releases/tag/5.0.10-patch1</url>
-      <description></description>
+      <description/>
     </release>
     <release version="5.0.10" date="2026-12-26">
       <url type="details">https://github.com/yairm210/Unciv/releases/tag/5.0.10</url>

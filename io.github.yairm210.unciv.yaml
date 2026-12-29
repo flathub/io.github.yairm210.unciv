@@ -35,8 +35,8 @@ modules:
       - type: file
         path: io.github.yairm210.unciv.appdata.xml
       - type: file
-        url: https://github.com/yairm210/Unciv/releases/download/5.0.10-patch1/Unciv.jar
-        sha256: 9ccc082588225b21c94c8ad03656ac702d30e44c84727bb06cfe9461e01bdf13
+        url: https://github.com/yairm210/Unciv/releases/download/5.0.11/Unciv.jar
+        sha256: 3482c97ae61057d4b5cf05d33c73b403fa54316e0c2a34e4e7fdd6650b7933b3
         x-checker-data:
           type: json
           url: https://api.github.com/repos/yairm210/Unciv/releases/latest
